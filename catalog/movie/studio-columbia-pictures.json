@@ -44,7 +44,8 @@
     {
       "id": "tt43438831",
       "type": "movie",
-      "name": "Treasure Island"
+      "name": "Treasure Island",
+      "poster": "https://image.tmdb.org/t/p/w500/cTFDPkgc03LHroByOU8eXL2MKSD.jpg"
     },
     {
       "id": "tt41857193",
@@ -58,10 +59,16 @@
       "poster": "https://image.tmdb.org/t/p/w500/hffIQJ2frm2HISo4ZlFwfiUHGQV.jpg"
     },
     {
+      "id": "tt16360004",
+      "type": "movie",
+      "name": "Spider-Man: Beyond the Spider-Verse",
+      "poster": "https://image.tmdb.org/t/p/w500/jsMslDmt9Epo7Psq1JQph6Wukm3.jpg"
+    },
+    {
       "id": "tt29873948",
       "type": "movie",
       "name": "The Legend of Zelda",
-      "poster": "https://image.tmdb.org/t/p/w500/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/obcEXMMrwSRIloR77egWSwOjZM2.jpg"
     },
     {
       "id": "tt26735127",
@@ -73,7 +80,7 @@
       "id": "tt36408401",
       "type": "movie",
       "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "poster": "https://image.tmdb.org/t/p/w500/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/5jO6rhfethzH7xdWl6KCOxCNCzQ.jpg"
     },
     {
       "id": "tt38686316",
@@ -98,12 +105,6 @@
       "type": "movie",
       "name": "Spider-Man: Brand New Day",
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg"
-    },
-    {
-      "id": "tt16360004",
-      "type": "movie",
-      "name": "Spider-Man: Beyond the Spider-Verse",
-      "poster": "https://image.tmdb.org/t/p/w500/vhmHrWUrUKoctCwXhYTJzLGy0t9.jpg"
     },
     {
       "id": "tt27613895",
@@ -586,6 +587,12 @@
       "poster": "https://image.tmdb.org/t/p/w500/e9NHATN0TJW6ZZPLLWFsKdilVl1.jpg"
     },
     {
+      "id": "tt1648190",
+      "type": "movie",
+      "name": "The Dark Tower",
+      "poster": "https://image.tmdb.org/t/p/w500/i9GUSgddIqrroubiLsvvMRYyRy0.jpg"
+    },
+    {
       "id": "tt6450752",
       "type": "movie",
       "name": "Puppy!",
@@ -812,6 +819,12 @@
       "type": "movie",
       "name": "The Amazing Spider-Man 2",
       "poster": "https://image.tmdb.org/t/p/w500/bU7nTmvmy0h3VUP01v1T2imgH6N.jpg"
+    },
+    {
+      "id": "tt1234721",
+      "type": "movie",
+      "name": "RoboCop",
+      "poster": "https://image.tmdb.org/t/p/w500/gM5ql3BKYmHG3WtZ0buKXN7xY8O.jpg"
     },
     {
       "id": "tt2177771",
@@ -1166,6 +1179,12 @@
       "type": "movie",
       "name": "Angels & Demons",
       "poster": "https://image.tmdb.org/t/p/w500/tFZQAuulEOtFTp0gHbVdEXwGrYe.jpg"
+    },
+    {
+      "id": "tt0838232",
+      "type": "movie",
+      "name": "The Pink Panther 2",
+      "poster": "https://image.tmdb.org/t/p/w500/aPg6iZjnBUlsmnCSGHX85T82AJ4.jpg"
     },
     {
       "id": "tt0963178",
@@ -2047,7 +2066,7 @@
       "id": "tt0138510",
       "type": "movie",
       "name": "Idle Hands",
-      "poster": "https://image.tmdb.org/t/p/w500/mCO4gU1lkViGXTkoRBEYrvjDIJu.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/hWwloeNK2Qjay9JwhgS1Utaqi3X.jpg"
     },
     {
       "id": "tt0139809",
@@ -2077,7 +2096,7 @@
       "id": "tt0120877",
       "type": "movie",
       "name": "Vampires",
-      "poster": "https://image.tmdb.org/t/p/w500/4JhaFBPwyC5IM1rKaRR07Gzutse.jpg"
+      "poster": "https://image.tmdb.org/t/p/w500/iBkoNEyjXNlruGxuiBbUS4iReeq.jpg"
     },
     {
       "id": "tt0149151",
